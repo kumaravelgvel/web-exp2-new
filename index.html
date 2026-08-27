@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Interior Design Studio - Project Inquiry</title>
+
+
+<style>
+
+/* Universal Selector */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f1eb;
+    color:#333;
+    line-height:1.6;
+}
+
+
+/* Main Container */
+
+.container{
+    width:90%;
+    max-width:800px;
+    margin:40px auto;
+}
+
+
+/* Header */
+
+header{
+    background:#6b4f3a;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    border-radius:12px 12px 0 0;
+}
+
+header h1{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+header p{
+    font-size:16px;
+}
+
+
+/* Form */
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:0 0 12px 12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+
+/* Labels */
+
+label{
+    display:block;
+    font-weight:bold;
+    color:#6b4f3a;
+    margin-bottom:6px;
+}
+
+
+/* Text, Email, Password, Number,
+Date and Telephone Inputs */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+    margin-bottom:18px;
+}
+
+
+/* Focus Effect */
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#a67c52;
+    box-shadow:0 0 5px rgba(166,124,82,0.4);
+}
+
+
+/* Radio Buttons and Checkboxes */
+
+.radio-group,
+.checkbox-group{
+    margin-bottom:20px;
+}
+
+.radio-group label,
+.checkbox-group label{
+    display:inline;
+    font-weight:normal;
+    color:#333;
+    margin-right:15px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right:5px;
+}
+
+
+/* Color Picker */
+
+input[type="color"]{
+    width:70px;
+    height:45px;
+    border:none;
+    cursor:pointer;
+    margin-bottom:18px;
+}
+
+
+/* File Upload */
+
+input[type="file"]{
+    width:100%;
+    padding:10px;
+    background:#f5f1eb;
+    border:1px dashed #a67c52;
+    border-radius:6px;
+    margin-bottom:18px;
+}
+
+
+/* Range Slider */
+
+input[type="range"]{
+    width:100%;
+    accent-color:#6b4f3a;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+
+/* Buttons */
+
+input[type="submit"],
+input[type="reset"]{
+    padding:12px 25px;
+    border:none;
+    border-radius:6px;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+
+/* Submit Button */
+
+input[type="submit"]{
+    background:#6b4f3a;
+}
+
+input[type="submit"]:hover{
+    background:#a67c52;
+}
+
+
+/* Reset Button */
+
+input[type="reset"]{
+    background:#777;
+}
+
+input[type="reset"]:hover{
+    background:#555;
+}
+
+
+/* Required Field */
+
+input:required,
+select:required,
+textarea:required{
+    border-left:4px solid #6b4f3a;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width:600px){
+
+    .container{
+        width:95%;
+        margin:20px auto;
+    }
+
+    header h1{
+        font-size:24px;
+    }
+
+    form{
+        padding:20px;
+    }
+
+    input[type="submit"],
+    input[type="reset"]{
+        width:100%;
+        margin:5px 0;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media screen and (max-width:400px){
+
+    header h1{
+        font-size:21px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+    form{
+        padding:15px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- Header -->
+
+<header>
+
+<h1>Elegant Spaces</h1>
+
+<p>Interior Design Studio - Project Inquiry Form</p>
+
+</header>
+
+
+<!-- Form -->
+
+<form>
+
+
+<!-- Client Name -->
+
+<label for="name">Client Name</label>
+
+<input type="text"
+id="name"
+name="name"
+placeholder="Enter your name"
+required>
+
+
+<!-- Email -->
+
+<label for="email">Email</label>
+
+<input type="email"
+id="email"
+name="email"
+placeholder="example@gmail.com"
+required>
+
+
+<!-- Password -->
+
+<label for="password">Project Password</label>
+
+<input type="password"
+id="password"
+name="password"
+placeholder="Create a password"
+required>
+
+
+<!-- Budget -->
+
+<label for="budget">Estimated Budget (₹)</label>
+
+<input type="number"
+id="budget"
+name="budget"
+min="10000"
+max="10000000"
+placeholder="Enter your estimated budget"
+required>
+
+
+<!-- Consultation Date -->
+
+<label for="date">Preferred Consultation Date</label>
+
+<input type="date"
+id="date"
+name="date"
+required>
+
+
+<!-- Property Type -->
+
+<label>Property Type</label>
+
+<div class="radio-group">
+
+<input type="radio"
+name="property"
+value="Apartment"
+required>
+
+Apartment
+
+<input type="radio"
+name="property"
+value="Villa">
+
+Villa
+
+<input type="radio"
+name="property"
+value="Office">
+
+Office
+
+</div>
+
+
+<!-- Services -->
+
+<label>Design Services Required</label>
+
+<div class="checkbox-group">
+
+<input type="checkbox"
+name="services"
+value="Living Room">
+
+Living Room
+
+<input type="checkbox"
+name="services"
+value="Bedroom">
+
+Bedroom
+
+<input type="checkbox"
+name="services"
+value="Kitchen">
+
+Kitchen
+
+<input type="checkbox"
+name="services"
+value="Office">
+
+Office
+
+</div>
+
+
+<!-- Interior Style -->
+
+<label for="style">Preferred Interior Style</label>
+
+<select id="style"
+name="style"
+required>
+
+<option value="">-- Select Style --</option>
+
+<option>Modern</option>
+
+<option>Minimalist</option>
+
+<option>Traditional</option>
+
+<option>Luxury</option>
+
+<option>Industrial</option>
+
+<option>Contemporary</option>
+
+</select>
+
+
+<!-- Requirements -->
+
+<label for="requirements">
+Project Requirements
+</label>
+
+<textarea
+id="requirements"
+name="requirements"
+rows="5"
+placeholder="Describe your interior design requirements"
+required></textarea>
+
+
+<!-- Color -->
+
+<label for="color">
+Preferred Theme Color
+</label>
+
+<input type="color"
+id="color"
+name="color"
+value="#6b4f3a">
+
+
+<!-- File -->
+
+<label for="file">
+Upload Room / Property Image
+</label>
+
+<input type="file"
+id="file"
+name="file"
+accept="image/*">
+
+
+<!-- Range -->
+
+<label for="modern">
+Modern Design Preference
+</label>
+
+<input type="range"
+id="modern"
+name="modern"
+min="0"
+max="100"
+value="50">
+
+
+<!-- Contact Number -->
+
+<label for="phone">
+Contact Number
+</label>
+
+<input type="tel"
+id="phone"
+name="phone"
+placeholder="9876543210"
+pattern="[0-9]{10}"
+required>
+
+
+<!-- Buttons -->
+
+<input type="submit"
+value="Submit Inquiry">
+
+<input type="reset"
+value="Reset">
+
+
+</form>
+
+</div>
+
+
+</body>
+
+</html>
+
